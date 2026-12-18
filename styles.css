@@ -71,6 +71,56 @@ textarea {
   font-family: inherit;
 }
 
+/* ==========================================================================
+   Accessibility Utilities (Visually Invisible Unless Activated)
+   ========================================================================== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  inset-inline-start: 16px;
+  z-index: 999;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--text-dark);
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: top 0.18s ease;
+}
+
+.skip-link:focus-visible {
+  top: 16px;
+  outline: 3px solid var(--accent-taupe);
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Crisp keyboard-only focus indicators (invisible for mouse users) */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 3px;
+}
+
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -513,7 +563,8 @@ textarea {
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
-.service-card:hover {
+.service-card:hover,
+.service-card:focus-visible {
   transform: translateY(-4px);
   box-shadow: var(--shadow-card);
   border-color: var(--accent-taupe);
@@ -715,7 +766,8 @@ textarea {
   z-index: 2;
 }
 
-.event-card-overlay h3 {
+.event-card-overlay .event-card-title {
+  display: block;
   margin: 0;
   font-size: 1.55rem;
   font-weight: 600;
@@ -723,7 +775,8 @@ textarea {
   transition: color 0.35s ease, text-shadow 0.35s ease;
 }
 
-.event-card-overlay p {
+.event-card-overlay .event-card-desc {
+  display: block;
   margin: 0;
   padding-block: 14px;
   font-size: 0.96rem;
@@ -760,14 +813,14 @@ textarea {
   opacity: 1;
 }
 
-.event-card:hover .event-card-overlay h3,
-.event-card:focus-visible .event-card-overlay h3 {
+.event-card:hover .event-card-overlay .event-card-title,
+.event-card:focus-visible .event-card-overlay .event-card-title {
   color: #ffffff;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
-.event-card:hover .event-card-overlay p,
-.event-card:focus-visible .event-card-overlay p {
+.event-card:hover .event-card-overlay .event-card-desc,
+.event-card:focus-visible .event-card-overlay .event-card-desc {
   opacity: 0;
   pointer-events: none;
 }
@@ -960,6 +1013,7 @@ textarea {
 }
 
 .carousel-dot {
+  position: relative;
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -968,6 +1022,12 @@ textarea {
   background-color: #cfc7bd;
   cursor: pointer;
   transition: transform var(--transition), background-color var(--transition);
+}
+
+.carousel-dot::before {
+  content: "";
+  position: absolute;
+  inset: -7px -5px;
 }
 
 .carousel-dot.is-active {
@@ -1160,9 +1220,18 @@ textarea {
 
 .form-group input:focus,
 .form-group textarea:focus {
-  outline: none;
   border-color: var(--accent-taupe);
   background-color: #ffffff;
+}
+
+.form-group input:focus:not(:focus-visible),
+.form-group textarea:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.form-group input[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] {
+  border-color: #b83b32;
 }
 
 .service-chips {
@@ -1196,6 +1265,11 @@ textarea {
   background-color: var(--accent-taupe);
   border-color: var(--accent-taupe);
   color: #ffffff;
+}
+
+.chip input:focus-visible + span {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 2px;
 }
 
 .form-actions {
@@ -1383,7 +1457,7 @@ textarea {
   margin-bottom: 18px;
 }
 
-.modal-header h3 {
+.modal-header h2 {
   margin: 0 0 6px;
   font-size: 1.55rem;
   font-weight: 500;
@@ -1577,7 +1651,57 @@ textarea {
 }
 
 @media (max-width: 640px) {
-  .container {
+  /* ==========================================================================
+   Accessibility Utilities (Visually Invisible Unless Activated)
+   ========================================================================== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  inset-inline-start: 16px;
+  z-index: 999;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--text-dark);
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: top 0.18s ease;
+}
+
+.skip-link:focus-visible {
+  top: 16px;
+  outline: 3px solid var(--accent-taupe);
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Crisp keyboard-only focus indicators (invisible for mouse users) */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 3px;
+}
+
+.container {
     padding-inline: 16px;
   }
 
@@ -1646,5 +1770,43 @@ textarea {
 
   .modal-panel {
     padding: 20px 16px;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion & High Contrast / Forced Colors Support
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn,
+  .service-card,
+  .event-card,
+  .carousel-btn,
+  .carousel-dot,
+  .social-btn,
+  .modal-panel,
+  .modal-nav,
+  .modal-close {
+    border: 1px solid ButtonText;
+  }
+
+  .nav-toggle span,
+  .promise-dot,
+  .carousel-dot.is-active {
+    background-color: ButtonText;
+    forced-color-adjust: none;
   }
 }

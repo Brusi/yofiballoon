@@ -167,17 +167,27 @@ function initMobileNav() {
   const menu = document.getElementById("mobileMenu");
   if (!toggle || !menu) return;
 
+  function setMenuOpen(open) {
+    menu.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "סגירת תפריט" : "פתיחת תפריט");
+  }
+
   toggle.addEventListener("click", () => {
-    const isOpen = !menu.hidden;
-    menu.hidden = isOpen;
-    toggle.setAttribute("aria-expanded", String(!isOpen));
+    setMenuOpen(menu.hidden);
   });
 
   menu.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      menu.hidden = true;
-      toggle.setAttribute("aria-expanded", "false");
+      setMenuOpen(false);
     });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !menu.hidden) {
+      setMenuOpen(false);
+      toggle.focus();
+    }
   });
 }
 
@@ -185,34 +195,63 @@ function initMobileNav() {
    Rotating Testimonials Carousel
    ========================================================================== */
 function initTestimonials() {
+  const carousel = document.querySelector(".testimonial-carousel");
   const viewport = document.getElementById("testimonialViewport");
   const dotsWrap = document.getElementById("testimonialDots");
   const prevBtn = document.getElementById("testimonialPrev");
   const nextBtn = document.getElementById("testimonialNext");
   if (!viewport || !dotsWrap) return;
 
+  const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   let activeIndex = 0;
   let autoTimer = null;
 
-  function renderDots() {
+  function renderDots(focusActive = false) {
     dotsWrap.innerHTML = "";
     TESTIMONIALS.forEach((item, idx) => {
+      const isActive = idx === activeIndex;
       const dot = document.createElement("button");
       dot.type = "button";
-      dot.className = `carousel-dot${idx === activeIndex ? " is-active" : ""}`;
-      dot.setAttribute("aria-label", `המלצה ${idx + 1} – ${item.name}`);
-      dot.setAttribute("aria-selected", String(idx === activeIndex));
+      dot.role = "tab";
+      dot.id = `testimonialTab-${idx}`;
+      dot.className = `carousel-dot${isActive ? " is-active" : ""}`;
+      dot.tabIndex = isActive ? 0 : -1;
+      dot.setAttribute("aria-label", `המלצה ${idx + 1} מתוך ${TESTIMONIALS.length} – ${item.name}`);
+      dot.setAttribute("aria-selected", String(isActive));
+      dot.setAttribute("aria-controls", "testimonialViewport");
       dot.addEventListener("click", () => {
         if (idx === activeIndex) return;
         const direction = idx > activeIndex ? "left" : "right";
-        goTo(idx, direction);
+        goTo(idx, direction, true);
         restartAuto();
       });
+      dot.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          goTo(activeIndex + 1, "left", true, true);
+          restartAuto();
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          goTo(activeIndex - 1, "right", true, true);
+          restartAuto();
+        } else if (e.key === "Home") {
+          e.preventDefault();
+          goTo(0, "right", true, true);
+          restartAuto();
+        } else if (e.key === "End") {
+          e.preventDefault();
+          goTo(TESTIMONIALS.length - 1, "left", true, true);
+          restartAuto();
+        }
+      });
       dotsWrap.appendChild(dot);
+      if (focusActive && isActive) {
+        dot.focus();
+      }
     });
   }
 
-  function renderSlide(direction = null) {
+  function renderSlide(direction = null, announce = false, focusActiveDot = false) {
     const item = TESTIMONIALS[activeIndex];
     const bubblesHtml = item.messages
       .map((msg) => `<div class="wa-bubble wa-bubble-client">${msg}</div>`)
@@ -224,8 +263,9 @@ function initTestimonials() {
           ? " slide-from-right"
           : "";
 
+    viewport.setAttribute("aria-live", announce ? "polite" : "off");
     viewport.innerHTML = `
-      <article class="testimonial-card${animClass}">
+      <article class="testimonial-card${animClass}" role="tabpanel" aria-roledescription="slide" aria-label="המלצה ${activeIndex + 1} מתוך ${TESTIMONIALS.length}" aria-labelledby="testimonialTab-${activeIndex}">
         <div class="wa-card-header">
           <div class="wa-client-info">
             <div class="wa-avatar" aria-hidden="true">${item.initials}</div>
@@ -234,7 +274,7 @@ function initTestimonials() {
               <p class="wa-client-event">${item.event}</p>
             </div>
           </div>
-          <div class="wa-stars" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+          <div class="wa-stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><span aria-hidden="true">★★★★★</span></div>
         </div>
         <div class="wa-chat-body">
           ${bubblesHtml}
@@ -242,17 +282,18 @@ function initTestimonials() {
         </div>
       </article>
     `;
-    renderDots();
+    renderDots(focusActiveDot);
   }
 
-  function goTo(idx, direction = "left") {
+  function goTo(idx, direction = "left", announce = false, focusActiveDot = false) {
     activeIndex = (idx + TESTIMONIALS.length) % TESTIMONIALS.length;
-    renderSlide(direction);
+    renderSlide(direction, announce, focusActiveDot);
   }
 
   function startAuto() {
     stopAuto();
-    autoTimer = window.setInterval(() => goTo(activeIndex + 1, "left"), 6500);
+    if (reducedMotionQuery.matches) return;
+    autoTimer = window.setInterval(() => goTo(activeIndex + 1, "left", false), 6500);
   }
 
   function stopAuto() {
@@ -268,17 +309,34 @@ function initTestimonials() {
   }
 
   prevBtn?.addEventListener("click", () => {
-    goTo(activeIndex - 1, "right");
+    goTo(activeIndex - 1, "right", true);
     restartAuto();
   });
 
   nextBtn?.addEventListener("click", () => {
-    goTo(activeIndex + 1, "left");
+    goTo(activeIndex + 1, "left", true);
     restartAuto();
   });
 
-  viewport.addEventListener("mouseenter", stopAuto);
-  viewport.addEventListener("mouseleave", startAuto);
+  const pauseTargets = [carousel, dotsWrap].filter(Boolean);
+  pauseTargets.forEach((target) => {
+    target.addEventListener("mouseenter", stopAuto);
+    target.addEventListener("mouseleave", startAuto);
+    target.addEventListener("focusin", stopAuto);
+    target.addEventListener("focusout", (e) => {
+      const nextFocus = e.relatedTarget;
+      const stillInside = pauseTargets.some((el) => nextFocus && el.contains(nextFocus));
+      if (!stillInside) startAuto();
+    });
+  });
+
+  reducedMotionQuery.addEventListener?.("change", () => {
+    if (reducedMotionQuery.matches) {
+      stopAuto();
+    } else {
+      startAuto();
+    }
+  });
 
   renderSlide();
   startAuto();
@@ -289,6 +347,7 @@ function initTestimonials() {
    ========================================================================== */
 function initGalleryModal() {
   const modal = document.getElementById("galleryModal");
+  const panel = modal?.querySelector(".modal-panel");
   const titleEl = document.getElementById("modalTitle");
   const descEl = document.getElementById("modalDesc");
   const imgEl = document.getElementById("modalImage");
@@ -298,10 +357,36 @@ function initGalleryModal() {
   const prevBtn = document.getElementById("modalPrev");
   const nextBtn = document.getElementById("modalNext");
   const closeBtn = document.getElementById("modalClose");
-  if (!modal) return;
+  if (!modal || !panel) return;
+
+  const backgroundLandmarks = Array.from(document.body.children).filter(
+    (el) => el !== modal && el.tagName !== "SCRIPT"
+  );
 
   let currentImages = [];
   let currentIdx = 0;
+  let lastFocusedElement = null;
+
+  function getFocusableElements() {
+    return Array.from(
+      panel.querySelectorAll(
+        'a[href], button:not([disabled]):not([hidden]), input:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter((el) => !el.hidden && el.offsetParent !== null);
+  }
+
+  function setBackgroundInert(isInert) {
+    backgroundLandmarks.forEach((el) => {
+      if ("inert" in el) {
+        el.inert = isInert;
+      }
+      if (isInert) {
+        el.setAttribute("aria-hidden", "true");
+      } else {
+        el.removeAttribute("aria-hidden");
+      }
+    });
+  }
 
   function renderModalImage() {
     const item = currentImages[currentIdx];
@@ -312,14 +397,21 @@ function initGalleryModal() {
     const multi = currentImages.length > 1;
     prevBtn.hidden = !multi;
     nextBtn.hidden = !multi;
+    thumbsEl.hidden = !multi;
     counterEl.textContent = multi ? `תמונה ${currentIdx + 1} מתוך ${currentImages.length}` : "";
 
     thumbsEl.innerHTML = "";
     if (multi) {
       currentImages.forEach((img, idx) => {
+        const isActive = idx === currentIdx;
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = `modal-thumb${idx === currentIdx ? " is-active" : ""}`;
+        btn.className = `modal-thumb${isActive ? " is-active" : ""}`;
+        btn.setAttribute(
+          "aria-label",
+          `הצגת תמונה ${idx + 1} מתוך ${currentImages.length}${img.alt ? `: ${img.alt}` : ""}`
+        );
+        btn.setAttribute("aria-current", isActive ? "true" : "false");
         btn.innerHTML = `<img src="${img.src}" alt="">`;
         btn.addEventListener("click", () => {
           currentIdx = idx;
@@ -331,23 +423,37 @@ function initGalleryModal() {
   }
 
   function openModal({ title, desc, images, startIndex = 0 }) {
+    lastFocusedElement = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     currentImages = images;
     currentIdx = Math.max(0, Math.min(startIndex, images.length - 1));
     titleEl.textContent = title;
     descEl.textContent = desc || "";
+    if (desc) {
+      modal.setAttribute("aria-describedby", "modalDesc");
+    } else {
+      modal.removeAttribute("aria-describedby");
+    }
     waCta.setAttribute("href", buildWhatsAppUrl());
     waCta.setAttribute("target", "_blank");
     waCta.setAttribute("rel", "noopener noreferrer");
 
     renderModalImage();
     modal.hidden = false;
+    setBackgroundInert(true);
     document.body.style.overflow = "hidden";
     closeBtn.focus();
   }
 
   function closeModal() {
+    if (modal.hidden) return;
     modal.hidden = true;
+    setBackgroundInert(false);
     document.body.style.overflow = "";
+    imgEl.removeAttribute("src");
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+      lastFocusedElement.focus();
+    }
+    lastFocusedElement = null;
   }
 
   // Event category cards
@@ -361,16 +467,29 @@ function initGalleryModal() {
 
   // Single photo cards (Services & Showcase trio)
   document.querySelectorAll("[data-lightbox-img]").forEach((el) => {
-    el.addEventListener("click", () => {
+    const activate = () => {
       const src = el.getAttribute("data-lightbox-img");
       const title = el.getAttribute("data-lightbox-title") || "YofiBalloon";
       const desc = el.getAttribute("data-lightbox-desc") || "";
+      const cardImg = el.querySelector("img");
+      const alt = cardImg?.getAttribute("alt")?.replace(/^הגדלת תמונה:\s*/, "") || title;
       openModal({
         title,
         desc,
-        images: [{ src, alt: title }]
+        images: [{ src, alt }]
       });
-    });
+    };
+
+    el.addEventListener("click", activate);
+
+    if (el.tagName !== "BUTTON" && el.tagName !== "A") {
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          activate();
+        }
+      });
+    }
   });
 
   prevBtn.addEventListener("click", () => {
@@ -390,7 +509,25 @@ function initGalleryModal() {
 
   document.addEventListener("keydown", (e) => {
     if (modal.hidden) return;
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape") {
+      e.preventDefault();
+      closeModal();
+      return;
+    }
+    if (e.key === "Tab") {
+      const focusable = getFocusableElements();
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+      return;
+    }
     if (e.key === "ArrowLeft" && currentImages.length > 1) nextBtn.click();
     if (e.key === "ArrowRight" && currentImages.length > 1) prevBtn.click();
   });
@@ -402,15 +539,46 @@ function initGalleryModal() {
 function initBookingForm() {
   const form = document.getElementById("bookingForm");
   const statusEl = document.getElementById("formStatus");
-  if (!form || !statusEl) return;
+  const nameInput = document.getElementById("clientName");
+  const phoneInput = document.getElementById("clientPhone");
+  if (!form || !statusEl || !nameInput || !phoneInput) return;
+
+  function setFieldValidity(input, isInvalid) {
+    if (isInvalid) {
+      input.setAttribute("aria-invalid", "true");
+      input.setAttribute("aria-describedby", "formStatus");
+    } else {
+      input.removeAttribute("aria-invalid");
+      input.removeAttribute("aria-describedby");
+    }
+  }
+
+  function setStatus(message, type = "") {
+    statusEl.textContent = message;
+    statusEl.className = type ? `form-status is-${type}` : "form-status";
+    statusEl.setAttribute("role", type === "error" ? "alert" : "status");
+  }
+
+  [nameInput, phoneInput].forEach((input) => {
+    input.addEventListener("input", () => {
+      if (input.value.trim()) {
+        setFieldValidity(input, false);
+      }
+    });
+  });
 
   function collectFormData() {
-    const name = document.getElementById("clientName").value.trim();
-    const phone = document.getElementById("clientPhone").value.trim();
+    const name = nameInput.value.trim();
+    const phone = phoneInput.value.trim();
+    const nameInvalid = !name;
+    const phoneInvalid = !phone;
 
-    if (!name || !phone) {
-      statusEl.textContent = "אנא מלאו שם וטלפון כדי שאוכל לחזור אליכם.";
-      statusEl.className = "form-status is-error";
+    setFieldValidity(nameInput, nameInvalid);
+    setFieldValidity(phoneInput, phoneInvalid);
+
+    if (nameInvalid || phoneInvalid) {
+      setStatus("אנא מלאו שם וטלפון כדי שאוכל לחזור אליכם.", "error");
+      (nameInvalid ? nameInput : phoneInput).focus();
       return null;
     }
 
@@ -432,8 +600,7 @@ function initBookingForm() {
 
     if (SITE_CONFIG.formspreeEndpoint) {
       try {
-        statusEl.textContent = "שולח פרטים...";
-        statusEl.className = "form-status";
+        setStatus("שולח פרטים...");
         const res = await fetch(SITE_CONFIG.formspreeEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -443,12 +610,12 @@ function initBookingForm() {
           })
         });
         if (!res.ok) throw new Error("Submit failed");
-        statusEl.textContent = "תודה רבה! הפרטים התקבלו ואחזור אליכם בהקדם.";
-        statusEl.className = "form-status is-success";
+        setStatus("תודה רבה! הפרטים התקבלו ואחזור אליכם בהקדם.", "success");
         form.reset();
+        setFieldValidity(nameInput, false);
+        setFieldValidity(phoneInput, false);
       } catch {
-        statusEl.textContent = "אירעה שגיאה בשליחה. אפשר לשלוח הודעה ישירה בוואטסאפ למענה מיידי.";
-        statusEl.className = "form-status is-error";
+        setStatus("אירעה שגיאה בשליחה. אפשר לשלוח הודעה ישירה בוואטסאפ למענה מיידי.", "error");
       }
       return;
     }
@@ -456,8 +623,7 @@ function initBookingForm() {
     const subject = encodeURIComponent(`בקשה לחזרה מאתר YofiBalloon – ${data.name}`);
     const body = encodeURIComponent(formatSummary(data));
     window.location.href = `mailto:${SITE_CONFIG.email}?subject=${subject}&body=${body}`;
-    statusEl.textContent = "נפתחה הודעת מייל מוכנה לשליחה עם הפרטים שלכם.";
-    statusEl.className = "form-status is-success";
+    setStatus("נפתחה הודעת מייל מוכנה לשליחה עם הפרטים שלכם.", "success");
   });
 }
 
