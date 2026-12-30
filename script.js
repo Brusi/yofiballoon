@@ -68,7 +68,7 @@ const CATEGORY_GALLERIES = {
     title: "זרי בלונים",
     desc: "זרי בלונים מעוצבים בקפידה – הדרך המושלמת לרגש, להפתיע ולשמח בהתאמה אישית לכל אירוע.",
     images: [
-      { src: "assets/images/gallery/bouquets/01-hollow-heart.jpg", alt: "סידור בלון לב חלול בגוון ורוד עתיק עם בלוני הליום רוז גולד ושמנת" },
+      { src: "assets/images/gallery/bouquets/01-hollow-heart.webp", alt: "סידור בלון לב חלול בגוון ורוד עתיק עם בלוני הליום רוז גולד ושמנת" },
       { src: "assets/images/gallery/bouquets/02-red-white-hearts.jpg", alt: "צמד זרי בלונים עומדים באדום ולבן פנינה עם לבבות כסף ומתנת בלונים" },
       { src: "assets/images/gallery/bouquets/03-star-helium-bouquet.jpg", alt: "זר בלוני הליום בסגול וזהב עם מרכז שולחן כוכב כסוף" },
       { src: "assets/images/gallery/bouquets/04-gold-gift-bouquet.jpg", alt: "מתנת בלונים בזהב כרום וסרט כסוף עם זר בלוני הליום בכחול וזהב" },
@@ -141,7 +141,7 @@ const CATEGORY_GALLERIES = {
     title: "עיצוב אירועים עסקיים",
     desc: "עיצוב חלל בהתאמה אישית, בלונים ממותגים ושילוב צבעי המותג לשפה עיצובית מדויקת.",
     images: [
-      { src: "assets/images/gallery/corporate/09-miloubar-branded-office.jpg", alt: "עיצוב בלונים ממותג למשרדי מילובר בצבעי המותג ירוק, לבן וכסף" },
+      { src: "assets/images/gallery/corporate/09-miloubar-branded-office.webp", alt: "עיצוב בלונים ממותג למשרדי מילובר בצבעי המותג ירוק, לבן וכסף" },
       { src: "assets/images/gallery/corporate/08-office-entrance-branded.jpg", alt: "צמד עמודי בלונים ממותגים בכניסה למשרדים בגווני ירוק, לבן וכסף" },
       { src: "assets/images/gallery/corporate/06-podium-purple-silver.jpg", alt: "עיצוב בלונים לטקס פודיום באירוע ספורט עם צמד עמודים בסגול וכסף" },
       { src: "assets/images/gallery/corporate/07-podium-red-white.jpg", alt: "עיצוב בלונים לטקס פודיום באירוע ספורט עם צמד עמודים באדום ולבן" },
@@ -156,7 +156,7 @@ const CATEGORY_GALLERIES = {
     title: "עיצוב שולחנות ושולחנות מתוקים",
     desc: "עיצוב שולחנות אירוח, מרכזי שולחן ושולחנות מתוקים מוקפדים שיוצרים מראה חגיגי והרמוני לכל אירוע.",
     images: [
-      { src: "assets/images/gallery/tables/01-round-table-sage-heart.jpg", alt: "שולחן אירוח עגול מעוצב עם ראנר ירוק מרווה, פרחים ובלוני לב וכוכב" },
+      { src: "assets/images/gallery/tables/01-round-table-sage-heart.webp", alt: "שולחן אירוח עגול מעוצב עם ראנר ירוק מרווה, פרחים ובלוני לב וכוכב" },
       { src: "assets/images/gallery/tables/02-hall-long-tables-blush.jpg", alt: "אולם מעוצב עם שולחנות אירוח ארוכים ובלוני הליום בזהב וורוד" },
       { src: "assets/images/gallery/tables/03-venue-tables-orbs.jpg", alt: "שולחנות אירוע עם ראנר ירוק מרווה, סידורי פרחים ובלוני כרום" },
       { src: "assets/images/gallery/tables/04-centerpiece-pink-vases.jpg", alt: "מרכז שולחן עם אגרטלי זכוכית, ורדים ורודים ועלי אקליפטוס על פלטת עץ" },
@@ -171,7 +171,7 @@ const CATEGORY_GALLERIES = {
     title: "שזירת פרחים",
     desc: "זרי פרחים טריים, סידורי פרחים על כן ציור, מרכזי שולחן וזרי ראש שזורים באהבה ובסטייל טבעי.",
     images: [
-      { src: "assets/images/gallery/flowers/01-pink-roses-arrangement.jpg", alt: "סידור פרחים טבעי עם ורדים ורודים, פרחי בר וירק רענן" },
+      { src: "assets/images/gallery/flowers/01-pink-roses-arrangement.webp", alt: "סידור פרחים טבעי עם ורדים ורודים, פרחי בר וירק רענן" },
       { src: "assets/images/gallery/flowers/02-sunflower-blue-bouquet.jpg", alt: "זר פרחים צבעוני ומרענן עם חמנייה, פרחים כחולים וירק" },
       { src: "assets/images/gallery/flowers/03-colorful-box-arrangement.jpg", alt: "סידור פרחים עשיר בקופסה לבנה עם חמנייה, ורדים ופרחי עונה" },
       { src: "assets/images/gallery/flowers/04-easel-sign-flowers.jpg", alt: "סידור פרחים מרשים בוורוד וירק על כן ציור עם שלט קבלת פנים" },

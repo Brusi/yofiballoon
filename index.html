@@ -3,17 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YofiBalloon | עיצוב בלונים ופרחים בסטייל לאירוע שלך – יפית מליק</title>
-  <meta name="description" content="YofiBalloon – עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע באזור הצפון (משגב, קריות, חיפה ומה שביניהם): בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים ואירועים עסקיים. יפית מליק.">
+  <title>YofiBalloon (יופי בלון) | עיצוב בלונים ופרחים בצפון – יפית מליק</title>
+  <meta name="description" content="YofiBalloon (יופי בלון) – עיצוב בלונים ופרחים יוקרתי ומותאם אישית בצפון: משגב, כרמיאל, קריות, חיפה, עכו, נהריה והסביבה. בת ובר מצווה, ברית, ימי הולדת ואירועים עסקיים.">
   <meta name="theme-color" content="#ece8e4">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://yofiballoon.co.il/">
+  <link rel="alternate" hreflang="he-IL" href="https://yofiballoon.co.il/">
+  <link rel="alternate" hreflang="x-default" href="https://yofiballoon.co.il/">
+  <link rel="manifest" href="site.webmanifest">
 
   <!-- Open Graph / WhatsApp & Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="YofiBalloon">
   <meta property="og:title" content="YofiBalloon | עיצוב בלונים ופרחים בסטייל לאירוע שלך – יפית מליק">
-  <meta property="og:description" content="עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע בצפון – משגב, קריות, חיפה ומה שביניהם: בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים ואירועים עסקיים.">
+  <meta property="og:description" content="עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע בצפון – משגב, כרמיאל, קריות, חיפה, עכו, נהריה והסביבה: בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים ואירועים עסקיים.">
   <meta property="og:url" content="https://yofiballoon.co.il/">
   <meta property="og:image" content="https://yofiballoon.co.il/assets/images/og-image.png?v=2">
   <meta property="og:image:type" content="image/png">
@@ -24,7 +28,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="YofiBalloon | עיצוב בלונים ופרחים בסטייל לאירוע שלך – יפית מליק">
-  <meta name="twitter:description" content="עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע בצפון – משגב, קריות, חיפה ומה שביניהם: בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים ואירועים עסקיים.">
+  <meta name="twitter:description" content="עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע בצפון – משגב, כרמיאל, קריות, חיפה, עכו, נהריה והסביבה: בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים ואירועים עסקיים.">
   <meta name="twitter:image" content="https://yofiballoon.co.il/assets/images/og-image.png?v=2">
   <meta name="twitter:image:alt" content="YofiBalloon – עיצוב בלונים ופרחים בסטייל לאירוע שלך, יפית מליק">
 
@@ -35,12 +39,158 @@
   <link rel="shortcut icon" href="favicon.ico?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png?v=2">
 
+  <!-- Preload Hero LCP Image -->
+  <link rel="preload" as="image" href="assets/images/hero-garland.webp" fetchpriority="high">
+
   <!-- Google Fonts: Heebo (Hebrew UI), Montserrat (YOFI Wordmark) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;600;700&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD) for Local SEO & Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://yofiballoon.co.il/#website",
+        "url": "https://yofiballoon.co.il/",
+        "name": "YofiBalloon – יופי בלון",
+        "alternateName": ["יופי בלון", "YofiBalloon", "יפית מליק עיצוב בלונים ופרחים"],
+        "inLanguage": "he-IL"
+      },
+      {
+        "@type": ["LocalBusiness", "EventPlanner"],
+        "@id": "https://yofiballoon.co.il/#business",
+        "name": "YofiBalloon – יופי בלון | יפית מליק",
+        "alternateName": ["יופי בלון", "YofiBalloon", "יפית מליק"],
+        "description": "עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע באזור הצפון – משגב, כרמיאל, קריות, חיפה, עכו, נהריה, קריית טבעון, יקנעם והגליל: בת ובר מצווה, ברית ובריתה, ימי הולדת, זרי בלונים, שזירת פרחים ואירועים עסקיים.",
+        "url": "https://yofiballoon.co.il/",
+        "telephone": "+972-50-445-5793",
+        "email": "yafitbri@walla.co.il",
+        "priceRange": "₪₪",
+        "image": [
+          "https://yofiballoon.co.il/assets/images/og-image.png",
+          "https://yofiballoon.co.il/assets/images/hero-garland.webp",
+          "https://yofiballoon.co.il/assets/images/about-yaffit.webp"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://yofiballoon.co.il/assets/images/logo-hero.png"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "יפית מליק"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "מחוז הצפון",
+          "addressCountry": "IL"
+        },
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "מועצה אזורית משגב" },
+          { "@type": "AdministrativeArea", "name": "הקריות" },
+          { "@type": "City", "name": "חיפה" },
+          { "@type": "City", "name": "כרמיאל" },
+          { "@type": "City", "name": "קריית ביאליק" },
+          { "@type": "City", "name": "קריית מוצקין" },
+          { "@type": "City", "name": "קריית אתא" },
+          { "@type": "City", "name": "קריית ים" },
+          { "@type": "Place", "name": "קריית חיים" },
+          { "@type": "City", "name": "עכו" },
+          { "@type": "City", "name": "נהריה" },
+          { "@type": "City", "name": "קריית טבעון" },
+          { "@type": "City", "name": "יקנעם" },
+          { "@type": "AdministrativeArea", "name": "הגליל המערבי" },
+          { "@type": "AdministrativeArea", "name": "הגליל התחתון" },
+          { "@type": "AdministrativeArea", "name": "צפון הארץ" }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/yofiballoon"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+972-50-445-5793",
+          "contactType": "customer service",
+          "availableLanguage": ["Hebrew"]
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "שירותי עיצוב בלונים ופרחים לאירועים",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "עיצוב בלונים וקירות צילום לבת ובר מצווה",
+                "description": "חישוקים, קשתות בלונים, קירות צילום ושערים בהתאמה מלאה לקונספט האירוע."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "עיצוב בלונים לברית ובריתה",
+                "description": "עיצובים עדינים ואלגנטיים לברית ולבריתה בגוונים רכים."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "זרי בלונים מעוצבים",
+                "description": "זרי בלונים ובלוני הליום בהתאמה אישית לכל אירוע."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "הפתעות יום הולדת ועיצוב חדרים",
+                "description": "חדר בהפתעה, בלוני ספרות ענקיים מעוצבים ובלוני הליום עם הקדשה אישית."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "בלונים מעוצבים ובלוני זכוכית עם הקדשה אישית",
+                "description": "בלוני זכוכית יוקרתיים עם הקדשות אישיות ועיצובים מותאמים."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "עיצוב אירועים עסקיים ובלונים ממותגים",
+                "description": "עיצוב חלל בהתאמה אישית, בלונים ממותגים ושילוב צבעי הלוגו."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "עיצוב שולחנות, מרכזי שולחן ושולחנות מתוקים",
+                "description": "עיצוב שולחנות אירוח, מרכזי שולחן ושולחנות מתוקים מוקפדים."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "שזירת פרחים לאירועים",
+                "description": "שזירת פרחים למרכז שולחן ובופה, סידורים על כן ציור, זר פרחים לראש ובוקה לכלה."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">דלגו לתוכן הראשי</a>
@@ -175,7 +325,7 @@
           </div>
           <div class="about-media">
             <img
-              src="assets/images/about-yaffit.jpg"
+              src="assets/images/about-yaffit.webp"
               alt="יפית מליק מחייכת ומחזיקה זר בלונים בגווני זהב ושחור"
               width="1067"
               height="1600"
@@ -276,23 +426,23 @@
             <p>טעימה קטנה מעיצובים שיצרתי באהבה עבור לקוחותיי</p>
           </div>
           <div class="trio-grid">
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/01-birthday-16-red.jpg" data-lightbox-title="הפתעת יום הולדת 16 באדום ושמפניה" data-lightbox-desc="בלוני ספרות מעוצבים עם פפיונים, מתנת בלונים ובלוני הליום לבבות">
-              <img src="assets/images/showcase/01-birthday-16-red.jpg" alt="הגדלת תמונה: הפתעת יום הולדת 16 בגווני אדום, שמפניה ולבן עם פפיונים ובלוני הליום" width="1456" height="2000" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: הפתעת יום הולדת 16 באדום ושמפניה" data-lightbox-img="assets/images/showcase/01-birthday-16-red.webp" data-lightbox-title="הפתעת יום הולדת 16 באדום ושמפניה" data-lightbox-desc="בלוני ספרות מעוצבים עם פפיונים, מתנת בלונים ובלוני הליום לבבות">
+              <img src="assets/images/showcase/01-birthday-16-red.webp" alt="הפתעת יום הולדת 16 בגווני אדום, שמפניה ולבן עם פפיונים ובלוני הליום" width="1200" height="1648" loading="lazy" decoding="async">
             </button>
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/02-bat-mitzvah-12-blush.jpg" data-lightbox-title="עיצוב בלונים לבת מצווה 12" data-lightbox-desc="ספרות שמפניה עם כתר זהב, לבבות בגווני פודרה ובלוני הליום תואמים">
-              <img src="assets/images/showcase/02-bat-mitzvah-12-blush.jpg" alt="הגדלת תמונה: עיצוב בלוני ספרות 12 בגווני שמפניה, ורוד פודרה ולבן עם כתר זהב" width="941" height="1672" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: עיצוב בלונים לבת מצווה 12" data-lightbox-img="assets/images/showcase/02-bat-mitzvah-12-blush.webp" data-lightbox-title="עיצוב בלונים לבת מצווה 12" data-lightbox-desc="ספרות שמפניה עם כתר זהב, לבבות בגווני פודרה ובלוני הליום תואמים">
+              <img src="assets/images/showcase/02-bat-mitzvah-12-blush.webp" alt="עיצוב בלוני ספרות 12 בגווני שמפניה, ורוד פודרה ולבן עם כתר זהב" width="941" height="1672" loading="lazy" decoding="async">
             </button>
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/03-centerpiece-roses-orbs.jpg" data-lightbox-title="מרכז שולחן עם פרחים ובלונים" data-lightbox-desc="שזירת ורדים ורודים ואקליפטוס על ראנר ירוק מרווה בשילוב בלוני הליום">
-              <img src="assets/images/showcase/03-centerpiece-roses-orbs.jpg" alt="הגדלת תמונה: מרכז שולחן עם ראנר ירוק מרווה, ורדים ורודים ואקליפטוס ובלוני הליום זהב ולבן" width="900" height="1600" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: מרכז שולחן עם פרחים ובלונים" data-lightbox-img="assets/images/showcase/03-centerpiece-roses-orbs.webp" data-lightbox-title="מרכז שולחן עם פרחים ובלונים" data-lightbox-desc="שזירת ורדים ורודים ואקליפטוס על ראנר ירוק מרווה בשילוב בלוני הליום">
+              <img src="assets/images/showcase/03-centerpiece-roses-orbs.webp" alt="מרכז שולחן עם ראנר ירוק מרווה, ורדים ורודים ואקליפטוס ובלוני הליום זהב ולבן" width="900" height="1600" loading="lazy" decoding="async">
             </button>
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/04-photowall-zohar-12.jpg" data-lightbox-title="קיר צילום לבת מצווה 12" data-lightbox-desc="קיר מעוצב עם קשת בלונים אורגנית בגווני ורוד ולבן וספרות מוארות 12">
-              <img src="assets/images/showcase/04-photowall-zohar-12.jpg" alt="הגדלת תמונה: קיר צילום לבת מצווה 12 בגווני ורוד פודרה ולבן עם קשת בלונים וספרות מוארות" width="900" height="1600" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: קיר צילום לבת מצווה 12" data-lightbox-img="assets/images/showcase/04-photowall-zohar-12.webp" data-lightbox-title="קיר צילום לבת מצווה 12" data-lightbox-desc="קיר מעוצב עם קשת בלונים אורגנית בגווני ורוד ולבן וספרות מוארות 12">
+              <img src="assets/images/showcase/04-photowall-zohar-12.webp" alt="קיר צילום לבת מצווה 12 בגווני ורוד פודרה ולבן עם קשת בלונים וספרות מוארות" width="900" height="1600" loading="lazy" decoding="async">
             </button>
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/05-custom-helium-13.jpg" data-lightbox-title="בלוני הליום עם הקדשה אישית" data-lightbox-desc="זר בלונים יוקרתי בשחור ולבן עם כיתוב מותאם אישית">
-              <img src="assets/images/showcase/05-custom-helium-13.jpg" alt="הגדלת תמונה: זר בלוני הליום בשחור ולבן עם הקדשה אישית ליום הולדת 13" width="1080" height="1650" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: בלוני הליום עם הקדשה אישית" data-lightbox-img="assets/images/showcase/05-custom-helium-13.webp" data-lightbox-title="בלוני הליום עם הקדשה אישית" data-lightbox-desc="זר בלונים יוקרתי בשחור ולבן עם כיתוב מותאם אישית">
+              <img src="assets/images/showcase/05-custom-helium-13.webp" alt="זר בלוני הליום בשחור ולבן עם הקדשה אישית ליום הולדת 13" width="1080" height="1650" loading="lazy" decoding="async">
             </button>
-            <button type="button" class="trio-item" aria-haspopup="dialog" data-lightbox-img="assets/images/showcase/06-champagne-50-gold.jpg" data-lightbox-title="עיצוב בלונים יוקרתי ליום הולדת 50" data-lightbox-desc="בלוני ספרות שמפניה וזהב עם בקבוק שמפניה ומפל בועות שקופות">
-              <img src="assets/images/showcase/06-champagne-50-gold.jpg" alt="הגדלת תמונה: עיצוב בלונים ליום הולדת 50 בגווני שמפניה, זהב ולבן עם בקבוק שמפניה ומפל בועות" width="1125" height="2000" loading="lazy" decoding="async">
+            <button type="button" class="trio-item" aria-haspopup="dialog" aria-label="הגדלת תמונה: עיצוב בלונים יוקרתי ליום הולדת 50" data-lightbox-img="assets/images/showcase/06-champagne-50-gold.webp" data-lightbox-title="עיצוב בלונים יוקרתי ליום הולדת 50" data-lightbox-desc="בלוני ספרות שמפניה וזהב עם בקבוק שמפניה ומפל בועות שקופות">
+              <img src="assets/images/showcase/06-champagne-50-gold.webp" alt="עיצוב בלונים ליום הולדת 50 בגווני שמפניה, זהב ולבן עם בקבוק שמפניה ומפל בועות" width="1125" height="2000" loading="lazy" decoding="async">
             </button>
           </div>
         </div>
@@ -333,7 +483,7 @@
 
         <div class="events-grid">
           <button type="button" class="event-card" data-category="bar-bat-mitzvah" aria-haspopup="dialog">
-            <img src="assets/images/event-bat-mitzvah.webp" alt="" width="800" height="890" loading="lazy" decoding="async">
+            <img src="assets/images/event-bat-mitzvah.webp" alt="קיר צילום ובלונים לבת ובר מצווה בגווני ורוד פודרה ולבן" width="800" height="890" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">בת/בר מצווה</span>
               <span class="event-card-desc">עיצובי בלונים וקירות צילום יוקרתיים – חישוקים, קשתות ושערים בהתאמה מלאה לקונספט האירוע בעיצובים מרהיבים שיוצרים אפקט WOW אמיתי לחגיגה בלתי נשכחת.</span>
@@ -342,7 +492,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="brit" aria-haspopup="dialog">
-            <img src="assets/images/event-brit.webp" alt="" width="800" height="1000" loading="lazy" decoding="async">
+            <img src="assets/images/event-brit.webp" alt="חישוק בלונים בתכלת ושמנת עם קוביות BABY לברית ובריתה" width="800" height="1000" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">ברית/ה</span>
               <span class="event-card-desc">עיצובים עדינים ואלגנטיים לברית ולבריתה, ליצירת אווירה מושלמת, רכה ומרגשת ביום המיוחד שלכם.</span>
@@ -351,7 +501,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="bouquets" aria-haspopup="dialog">
-            <img src="assets/images/gallery/bouquets/01-hollow-heart.jpg" alt="" width="1222" height="1659" loading="lazy" decoding="async">
+            <img src="assets/images/gallery/bouquets/01-hollow-heart.webp" alt="זר בלונים מעוצב עם בלון לב חלול ובלוני הליום ברוז גולד ושמנת" width="1200" height="1629" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">זרי בלונים</span>
               <span class="event-card-desc">זרי בלונים מעוצבים בקפידה – הדרך המושלמת לרגש, להפתיע ולשמח בהתאמה אישית לכל אירוע, במגוון צבעים ודוגמאות.</span>
@@ -360,7 +510,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="birthday" aria-haspopup="dialog">
-            <img src="assets/images/event-birthday-9.webp" alt="" width="960" height="1200" loading="lazy" decoding="async">
+            <img src="assets/images/event-birthday-9.webp" alt="עיצוב הפתעת יום הולדת מבלונים בגווני ורוד עתיק, שמנת וזהב" width="960" height="1200" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">הפתעת יום הולדת</span>
               <span class="event-card-desc">עיצובי הפתעה מרשימים ומשמחים שיוצרים רגעים של התרגשות אמיתית לכל גיל.</span>
@@ -369,7 +519,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="custom-balloons" aria-haspopup="dialog">
-            <img src="assets/images/event-crowns.webp" alt="" width="1200" height="960" loading="lazy" decoding="async">
+            <img src="assets/images/event-crowns.webp" alt="בלונים מעוצבים יוקרתיים עם כתרי זהב כרום ולבן" width="1200" height="960" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">בלונים מעוצבים</span>
               <span class="event-card-desc">בלוני זכוכית מרשימים ויוקרתיים עם הקדשות אישיות ועיצובים ייחודיים, מיתוגים יצירתיים לעסקים, חברות ואירועים מיוחדים.</span>
@@ -378,7 +528,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="corporate" aria-haspopup="dialog">
-            <img src="assets/images/gallery/corporate/09-miloubar-branded-office.jpg" alt="" width="1050" height="1400" loading="lazy" decoding="async">
+            <img src="assets/images/gallery/corporate/09-miloubar-branded-office.webp" alt="עיצוב אירוע עסקי עם בלונים ממותגים בצבעי המותג" width="1050" height="1400" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">עיצוב אירועים עסקיים</span>
               <span class="event-card-desc">עיצוב חלל בהתאמה אישית, בלונים מעוצבים וממותגים, שילוב צבעי הלוגו ויצירת שפה עיצובית מדויקת שמתחברת לאופי החברה ולסוג האירוע.</span>
@@ -387,7 +537,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="tables" aria-haspopup="dialog">
-            <img src="assets/images/gallery/tables/01-round-table-sage-heart.jpg" alt="" width="788" height="1106" loading="lazy" decoding="async">
+            <img src="assets/images/gallery/tables/01-round-table-sage-heart.webp" alt="עיצוב שולחן אירוח עגול עם ראנר ירוק מרווה, פרחים ובלונים" width="788" height="1106" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">עיצוב שולחנות ושולחנות מתוקים</span>
               <span class="event-card-desc">עיצוב שולחנות אירוח, מרכזי שולחן ושולחנות מתוקים מוקפדים שיוצרים אווירה חגיגית, אסתטית והרמונית לכל אירוע.</span>
@@ -396,7 +546,7 @@
           </button>
 
           <button type="button" class="event-card" data-category="flowers" aria-haspopup="dialog">
-            <img src="assets/images/gallery/flowers/01-pink-roses-arrangement.jpg" alt="" width="788" height="868" loading="lazy" decoding="async">
+            <img src="assets/images/gallery/flowers/01-pink-roses-arrangement.webp" alt="שזירת פרחים טריים עם ורדים ורודים וירק רענן" width="788" height="868" loading="lazy" decoding="async">
             <span class="event-card-overlay">
               <span class="event-card-title">שזירת פרחים</span>
               <span class="event-card-desc">זרי פרחים טריים, סידורים על כן ציור, מרכזי שולחן וזרי ראש שזורים באהבה ובסטייל טבעי ומוקפד.</span>
@@ -421,7 +571,25 @@
           </button>
 
           <div class="testimonial-viewport" id="testimonialViewport" aria-live="off" aria-atomic="true">
-            <!-- Rendered by script.js so testimonials are super easy to edit & extend -->
+            <article class="testimonial-card" role="group" aria-roledescription="slide" aria-label="המלצה 1 מתוך 17 – יעקב סודרי">
+              <div class="wa-card-header">
+                <div class="wa-client-info">
+                  <div class="wa-avatar" aria-hidden="true">יס</div>
+                  <div>
+                    <p class="wa-client-name">יעקב סודרי</p>
+                    <p class="wa-client-event">הפתעת יום הולדת ועיצוב מלא</p>
+                  </div>
+                </div>
+                <div class="wa-header-meta">
+                  <div class="wa-stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><span aria-hidden="true">★★★★★</span></div>
+                </div>
+              </div>
+              <div class="wa-chat-body">
+                <div class="wa-bubble wa-bubble-client">הייתה הפתעה אדירה! תודה רבה יצא מושלם.</div>
+                <div class="wa-bubble wa-bubble-client">כל ההמלצות שלך עזרו מאוד – הפרחים, העוגה טעימה מאוד. שרק נזכה בשמחות! ותודה גם על המתנה, זה היה מכל הלב בשבילך.</div>
+                <div class="wa-bubble wa-bubble-yaffit">תודה 🙏🙏 שתהיה שבת שלום 🌸</div>
+              </div>
+            </article>
           </div>
 
           <button type="button" class="carousel-btn carousel-next" id="testimonialNext" aria-label="המלצה הבאה">
@@ -628,6 +796,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

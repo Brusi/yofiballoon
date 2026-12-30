@@ -1,0 +1,29 @@
+{
+  "name": "YofiBalloon – עיצוב בלונים ופרחים בסטייל | יפית מליק",
+  "short_name": "YofiBalloon",
+  "description": "עיצוב בלונים ופרחים יוקרתי ומותאם אישית לכל אירוע באזור הצפון – משגב, כרמיאל, קריות, חיפה, עכו, נהריה והסביבה.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ece8e4",
+  "icons": [
+    {
+      "src": "assets/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
