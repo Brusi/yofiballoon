@@ -14,7 +14,7 @@
 const SITE_CONFIG = {
   businessName: "YofiBalloon – יפית מליק",
   whatsappNumber: "972504455793",
-  whatsappMessage: "היי יפית! ראיתי את האתר שלך ואשמח לשמוע פרטים על עיצוב בלונים לאירוע",
+  whatsappMessage: "היי יפית! ראיתי את האתר שלך ואשמח לשמוע פרטים על עיצוב בלונים ופרחים לאירוע",
   phoneDisplay: "+972-50-445-5793",
   email: "yafitbri@walla.co.il",
   instagramUrl: "https://www.instagram.com/yofiballoon",
@@ -108,14 +108,14 @@ const TESTIMONIALS = [
     reply: "תודה 🙏🙏 שתהיה שבת שלום 🌸"
   },
   {
-    name: "מישל",
-    initials: "מי",
-    event: "עיצוב בלונים ליום הולדת 43",
+    name: "סיוון",
+    initials: "סי",
+    event: "קיר בלונים לבת מצווה",
+    source: "המלצה מקבוצת קהילה",
     messages: [
-      "תודה אלופה יצא מהמם",
-      "מרשים מאוד שווה את הכסף"
-    ],
-    reply: "שיהיה מזל טוב וחג שמייח 💫 באהבה 🌸💕"
+      "רוצה לפרגן ליפית, עשתה עבודה מקסימה בבת מצווה של אלמוג ❤️",
+      "כל מי שנכנס לבת מצווה התרשם מאוד וזה הכניס לאווירה ואנשים הצטלמו ליד הקיר בלונים, ממליצה בחום!!!"
+    ]
   },
   {
     name: "אסנת פרס גלבוע",
@@ -126,6 +126,130 @@ const TESTIMONIALS = [
       "בוקר טוב, תודה. ההפתעה הייתה מדהימה 💛🩵 יש לך עמוד אינסטגרם?"
     ],
     reply: "באהבה 🤍 איזה משמח! תהנו ושבת שלום 💫"
+  },
+  {
+    name: "הפקת אירוע קהילתי",
+    initials: "הק",
+    event: "עיצוב ותרומה לאירוע מיוחד",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "הכרתי את יפית המהממת, אישה עם לב ענק שפשוט נרתמה מכל הלב לפרויקט שהקמנו.",
+      "מעבר לנתינה שלה, התרשמתי כל כך מצורת העבודה שלה. הכול יפה, מסודר, מקצועי, עם המון השקעה ואהבה. פשוט אישה מושלמת, עם לב זהב וידי קסם ❤️"
+    ],
+    reply: "הייתה לי הזכות, משפחה מקסימה 🤍 תודה על כל המילים 🙏🏻"
+  },
+  {
+    name: "אפי",
+    initials: "אפ",
+    event: "עיצוב בלונים ליום הולדת 84",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "איזה כייף שיש לנו באבטליון מעצבת בלונים כל כך מוכשרת שהופכת כל אירוע להרבה יותר חגיגי ומושקע 😍❤️🎉 תודה רבה יפית את אלופה!"
+    ]
+  },
+  {
+    name: "הילה בן יהודה",
+    initials: "הב",
+    event: "עמידות ואיכות הבלונים (4 חודשים אחרי)",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "הבלון לב כמו זה שבתמונה שהיא הכינה לי ליום הולדת עדיין מעל המיטה שלי מנופח ויפה.. ונולדתי בחודש מאי 😅"
+    ]
+  },
+  {
+    name: "מישל",
+    initials: "מי",
+    event: "עיצוב בלונים ליום הולדת 43",
+    messages: [
+      "תודה אלופה יצא מהמם, מרשים מאוד שווה את הכסף",
+      "ברצוני לפרגן ליפית מליק ״מעצבת בלונים״ שבאה ועיצבה לנו את חלל הבית בבלונים מושלמים עבור אירוע יומהולדת של דקלה."
+    ],
+    reply: "שיהיה מזל טוב וחג שמייח 💫 באהבה 🌸💕"
+  },
+  {
+    name: "נורית",
+    initials: "נו",
+    event: "לקוחה חוזרת – שני אירועים",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "מצטרפת להמלצה! עשתה לי שני אירועים מושקעים עד הפרט האחרון 🩷"
+    ]
+  },
+  {
+    name: "אילת",
+    initials: "אי",
+    event: "המלצת לקוחה",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "יפית פשוט מושלמת ועושה הכל באהבה ובהקשבה מלאה ללקוח, אין שני לך אהובה"
+    ]
+  },
+  {
+    name: "עדי ולרשטיין",
+    initials: "עו",
+    event: "פרגון על עיצוב ויצירתיות",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "יפית העיצובים שלך הולכים משתפרים ומשתכללים, אני מזהה המון יצירתיות. אני מאמינה שתמשיכי לחוות הצלחה בעסק ❤️"
+    ]
+  },
+  {
+    name: "יעל",
+    initials: "יע",
+    event: "עיצוב בלונים ליום הולדת",
+    messages: [
+      "יש לך עיצוב משגע... תעריכי את עצמך, את שווה",
+      "מרשה לעצמי לפרגן"
+    ],
+    reply: "תודה ❣️ ממש תודה 🙏🏻"
+  },
+  {
+    name: "חן",
+    initials: "חן",
+    event: "עיצוב בלונים ליום הולדת 15",
+    messages: [
+      "ואוווו אלופה את!!! תודה! אמליץ עליך"
+    ],
+    reply: "הבלונים הגיעו ליעד 💪🏻 ה״מתנה״ מתנה ממני 🤍 שיהיה המון מזל טוב 🪄"
+  },
+  {
+    name: "עדי קרני",
+    initials: "עק",
+    event: "הפתעת יום הולדת בבית",
+    messages: [
+      "מושלםםםםם תודה רבה רבה 🎁❤️❤️",
+      "מושלם!!!!"
+    ],
+    reply: "שיהיה לך מזל טוב ענקי 🤍 שתהיה שבת שלום 🕊️"
+  },
+  {
+    name: "שירי",
+    initials: "שי",
+    event: "עיצוב בלונים ליום הולדת 16",
+    messages: [
+      "מאושרת ממש 🤩🤩🤩",
+      "תודה 🙏"
+    ],
+    reply: "איזו מתוקה 🤍 איזה כייף ✨"
+  },
+  {
+    name: "דקלה",
+    initials: "דק",
+    event: "המלצה מקבוצת משגב",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "ממליצה בחום על יפית, היה עיצוב מושקע ויפה ❤️❤️"
+    ]
+  },
+  {
+    name: "חוגגת יום הולדת 30",
+    initials: "30",
+    event: "עיצוב בלונים ליום הולדת 30",
+    source: "המלצה מקבוצת קהילה",
+    messages: [
+      "לא רק לילדים.... 😅 תודה ליפית 💕",
+      "תגובות מהקבוצה: ״וואוו התחלה יפיפיה של עשור חדש״ · ״איזה כיף לקום ככה 😃״"
+    ]
   }
 ];
 
@@ -236,65 +360,40 @@ function initMobileNav() {
 function initTestimonials() {
   const carousel = document.querySelector(".testimonial-carousel");
   const viewport = document.getElementById("testimonialViewport");
-  const dotsWrap = document.getElementById("testimonialDots");
+  const counterEl = document.getElementById("testimonialCounter");
+  const progressBar = document.getElementById("testimonialProgressBar");
   const prevBtn = document.getElementById("testimonialPrev");
   const nextBtn = document.getElementById("testimonialNext");
-  if (!viewport || !dotsWrap) return;
+  if (!viewport) return;
 
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   let activeIndex = 0;
   let autoTimer = null;
+  let touchStartX = null;
+  let touchStartY = null;
 
-  function renderDots(focusActive = false) {
-    dotsWrap.innerHTML = "";
-    TESTIMONIALS.forEach((item, idx) => {
-      const isActive = idx === activeIndex;
-      const dot = document.createElement("button");
-      dot.type = "button";
-      dot.role = "tab";
-      dot.id = `testimonialTab-${idx}`;
-      dot.className = `carousel-dot${isActive ? " is-active" : ""}`;
-      dot.tabIndex = isActive ? 0 : -1;
-      dot.setAttribute("aria-label", `המלצה ${idx + 1} מתוך ${TESTIMONIALS.length} – ${item.name}`);
-      dot.setAttribute("aria-selected", String(isActive));
-      dot.setAttribute("aria-controls", "testimonialViewport");
-      dot.addEventListener("click", () => {
-        if (idx === activeIndex) return;
-        const direction = idx > activeIndex ? "left" : "right";
-        goTo(idx, direction, true);
-        restartAuto();
-      });
-      dot.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowLeft") {
-          e.preventDefault();
-          goTo(activeIndex + 1, "left", true, true);
-          restartAuto();
-        } else if (e.key === "ArrowRight") {
-          e.preventDefault();
-          goTo(activeIndex - 1, "right", true, true);
-          restartAuto();
-        } else if (e.key === "Home") {
-          e.preventDefault();
-          goTo(0, "right", true, true);
-          restartAuto();
-        } else if (e.key === "End") {
-          e.preventDefault();
-          goTo(TESTIMONIALS.length - 1, "left", true, true);
-          restartAuto();
-        }
-      });
-      dotsWrap.appendChild(dot);
-      if (focusActive && isActive) {
-        dot.focus();
-      }
-    });
+  function updateStatus() {
+    const total = TESTIMONIALS.length;
+    if (counterEl) {
+      counterEl.textContent = `המלצה ${activeIndex + 1} מתוך ${total}`;
+    }
+    if (progressBar) {
+      const pct = ((activeIndex + 1) / total) * 100;
+      progressBar.style.width = `${pct}%`;
+    }
   }
 
-  function renderSlide(direction = null, announce = false, focusActiveDot = false) {
+  function renderSlide(direction = null, announce = false) {
     const item = TESTIMONIALS[activeIndex];
     const bubblesHtml = item.messages
       .map((msg) => `<div class="wa-bubble wa-bubble-client">${msg}</div>`)
       .join("");
+    const replyHtml = item.reply
+      ? `<div class="wa-bubble wa-bubble-yaffit">${item.reply}</div>`
+      : "";
+    const sourceBadgeHtml = item.source
+      ? `<span class="wa-source-badge">${item.source}</span>`
+      : "";
     const animClass =
       direction === "left"
         ? " slide-from-left"
@@ -304,7 +403,7 @@ function initTestimonials() {
 
     viewport.setAttribute("aria-live", announce ? "polite" : "off");
     viewport.innerHTML = `
-      <article class="testimonial-card${animClass}" role="tabpanel" aria-roledescription="slide" aria-label="המלצה ${activeIndex + 1} מתוך ${TESTIMONIALS.length}" aria-labelledby="testimonialTab-${activeIndex}">
+      <article class="testimonial-card${animClass}" role="group" aria-roledescription="slide" aria-label="המלצה ${activeIndex + 1} מתוך ${TESTIMONIALS.length} – ${item.name}">
         <div class="wa-card-header">
           <div class="wa-client-info">
             <div class="wa-avatar" aria-hidden="true">${item.initials}</div>
@@ -313,20 +412,23 @@ function initTestimonials() {
               <p class="wa-client-event">${item.event}</p>
             </div>
           </div>
-          <div class="wa-stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><span aria-hidden="true">★★★★★</span></div>
+          <div class="wa-header-meta">
+            <div class="wa-stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><span aria-hidden="true">★★★★★</span></div>
+            ${sourceBadgeHtml}
+          </div>
         </div>
         <div class="wa-chat-body">
           ${bubblesHtml}
-          <div class="wa-bubble wa-bubble-yaffit">${item.reply}</div>
+          ${replyHtml}
         </div>
       </article>
     `;
-    renderDots(focusActiveDot);
+    updateStatus();
   }
 
-  function goTo(idx, direction = "left", announce = false, focusActiveDot = false) {
+  function goTo(idx, direction = "left", announce = false) {
     activeIndex = (idx + TESTIMONIALS.length) % TESTIMONIALS.length;
-    renderSlide(direction, announce, focusActiveDot);
+    renderSlide(direction, announce);
   }
 
   function startAuto() {
@@ -357,17 +459,67 @@ function initTestimonials() {
     restartAuto();
   });
 
-  const pauseTargets = [carousel, dotsWrap].filter(Boolean);
-  pauseTargets.forEach((target) => {
-    target.addEventListener("mouseenter", stopAuto);
-    target.addEventListener("mouseleave", startAuto);
-    target.addEventListener("focusin", stopAuto);
-    target.addEventListener("focusout", (e) => {
-      const nextFocus = e.relatedTarget;
-      const stillInside = pauseTargets.some((el) => nextFocus && el.contains(nextFocus));
-      if (!stillInside) startAuto();
-    });
+  carousel?.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      goTo(activeIndex + 1, "left", true);
+      restartAuto();
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      goTo(activeIndex - 1, "right", true);
+      restartAuto();
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      goTo(0, "right", true);
+      restartAuto();
+    } else if (e.key === "End") {
+      e.preventDefault();
+      goTo(TESTIMONIALS.length - 1, "left", true);
+      restartAuto();
+    }
   });
+
+  viewport.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length !== 1) return;
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    },
+    { passive: true }
+  );
+
+  viewport.addEventListener(
+    "touchend",
+    (e) => {
+      if (touchStartX === null || touchStartY === null) return;
+      const touch = e.changedTouches[0];
+      const deltaX = touch.clientX - touchStartX;
+      const deltaY = touch.clientY - touchStartY;
+      touchStartX = null;
+      touchStartY = null;
+
+      if (Math.abs(deltaX) < 40 || Math.abs(deltaX) < Math.abs(deltaY)) return;
+      if (deltaX > 0) {
+        goTo(activeIndex + 1, "left", true);
+      } else {
+        goTo(activeIndex - 1, "right", true);
+      }
+      restartAuto();
+    },
+    { passive: true }
+  );
+
+  if (carousel) {
+    carousel.addEventListener("mouseenter", stopAuto);
+    carousel.addEventListener("mouseleave", startAuto);
+    carousel.addEventListener("focusin", stopAuto);
+    carousel.addEventListener("focusout", (e) => {
+      if (!e.relatedTarget || !carousel.contains(e.relatedTarget)) {
+        startAuto();
+      }
+    });
+  }
 
   reducedMotionQuery.addEventListener?.("change", () => {
     if (reducedMotionQuery.matches) {
