@@ -160,6 +160,45 @@ function wireBusinessLinks() {
 }
 
 /* ==========================================================================
+   Sticky Navbar Brand Visibility (show navbar logo once hero logo scrolls off)
+   ========================================================================== */
+function initStickyNavBrand() {
+  const siteNav = document.getElementById("siteNav");
+  const navBrand = document.getElementById("navBrand");
+  const heroLogo = document.getElementById("heroLogoImg");
+  if (!siteNav || !navBrand || !heroLogo) return;
+
+  function setDocked(docked) {
+    siteNav.classList.toggle("is-docked", docked);
+    if (docked) {
+      navBrand.removeAttribute("aria-hidden");
+      navBrand.removeAttribute("tabindex");
+    } else {
+      navBrand.setAttribute("aria-hidden", "true");
+      navBrand.setAttribute("tabindex", "-1");
+    }
+  }
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        const scrolledPast = !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
+        setDocked(scrolledPast);
+      },
+      { threshold: 0 }
+    );
+    observer.observe(heroLogo);
+  } else {
+    const onScroll = () => {
+      setDocked(heroLogo.getBoundingClientRect().bottom <= 0);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+}
+
+/* ==========================================================================
    Mobile Navigation Drawer
    ========================================================================== */
 function initMobileNav() {
@@ -632,6 +671,7 @@ function initBookingForm() {
    ========================================================================== */
 document.addEventListener("DOMContentLoaded", () => {
   wireBusinessLinks();
+  initStickyNavBrand();
   initMobileNav();
   initTestimonials();
   initGalleryModal();

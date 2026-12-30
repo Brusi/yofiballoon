@@ -44,10 +44,29 @@
 <body>
   <a href="#main-content" class="skip-link">דלגו לתוכן הראשי</a>
 
+  <!-- Top Brand Masthead (scrolls away above the sticky navbar) -->
+  <div class="site-masthead" id="top">
+    <div class="container">
+      <div class="hero-banner">
+        <a href="#top" class="hero-logo-wrap" aria-label="YofiBalloon – דף הבית">
+          <img
+            src="assets/images/logo-hero.png"
+            alt="YOFI Balloon"
+            class="hero-logo-img"
+            id="heroLogoImg"
+            width="1090"
+            height="697"
+            fetchpriority="high"
+          >
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- Sticky Top Navigation -->
-  <header class="site-nav" id="top">
+  <header class="site-nav" id="siteNav">
     <div class="container nav-inner">
-      <a href="#top" class="nav-brand" aria-label="YofiBalloon – חזרה לראש העמוד">
+      <a href="#top" class="nav-brand" id="navBrand" aria-label="YofiBalloon – חזרה לראש העמוד" aria-hidden="true" tabindex="-1">
         <span class="nav-brand-text" lang="en">YofiBalloon</span>
       </a>
 
@@ -91,20 +110,6 @@
     <!-- PAGE 1: HERO BANNER & INTRO -->
     <section class="hero-section" aria-labelledby="heroHeading">
       <div class="container">
-        <div class="hero-banner">
-          <!-- Brand Wordmark (Centered Solo) -->
-          <div class="hero-logo-wrap">
-            <img
-              src="assets/images/logo-hero.png"
-              alt="YOFI Balloon"
-              class="hero-logo-img"
-              width="1090"
-              height="697"
-              fetchpriority="high"
-            >
-          </div>
-        </div>
-
         <!-- Hero Garland Image with Tagline + Signature Overlay -->
         <div class="hero-photo-frame">
           <img
