@@ -521,6 +521,13 @@ textarea:focus-visible {
   gap: 14px;
 }
 
+.icon-pin {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: var(--accent-taupe);
+}
+
 /* ==========================================================================
    PAGE 2: About Yaffit
    ========================================================================== */
@@ -1220,6 +1227,16 @@ textarea:focus-visible {
   justify-content: center;
 }
 
+.contact-service-area {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: -8px 0 22px;
+  font-size: 0.93rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
 .contact-wa-block {
   margin-bottom: 6px;
 }
@@ -1401,6 +1418,17 @@ textarea:focus-visible {
   font-size: 1.05rem;
   font-weight: 300;
   color: var(--text-primary);
+}
+
+.footer-location {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--text-muted);
 }
 
 .footer-signature-img {
