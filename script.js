@@ -35,14 +35,33 @@ const CATEGORY_GALLERIES = {
       { src: "assets/images/gallery/bar-bat-mitzvah/04-columns-hearts-12.jpg", alt: "עמודי בלונים לבת מצווה עם ספרות 12 כסופות ולבבות בגווני ורוד עתיק וזהב" },
       { src: "assets/images/gallery/bar-bat-mitzvah/05-entrance-arch-12.jpg", alt: "שער בלונים בכניסה לאירוע בת מצווה בגווני תכלת, ורוד ולבן עם ספרות 12" },
       { src: "assets/images/gallery/bar-bat-mitzvah/06-black-gold-12.jpg", alt: "מעמד בלוני ספרות 12 כסופות עם כתר ובסיס שחור וזהב כרום לבת מצווה" },
-      { src: "assets/images/gallery/bar-bat-mitzvah/07-blue-crown-13.jpg", alt: "מעמד בלוני ספרות 13 לבר מצווה עם כתר זהב ובסיס כחול וכסף" }
+      { src: "assets/images/gallery/bar-bat-mitzvah/07-blue-crown-13.jpg", alt: "מעמד בלוני ספרות 13 לבר מצווה עם כתר זהב ובסיס כחול וכסף" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/08-champagne-crown-12.jpg", alt: "מעמד ספרות 12 בשמפניה עם כתר זהב, לבבות ובלוני הליום בוורוד" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/09-photowall-zohar-12.jpg", alt: "קיר צילום זוהר בת מצווה 12 בגווני ורוד ולבן עם ספרות מוארות" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/10-hoop-blue-gold-12.jpg", alt: "חישוק בלונים בגווני כחול, תכלת, שמנת וזהב עם ספרות 12 לבנות" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/11-silver-pink-12.jpg", alt: "ספרות 12 כסופות על בסיס ורוד פנינה עם שלט יום הולדת שמח" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/12-gold-olive-13.jpg", alt: "מעמד ספרות 13 בזהב מטאלי על בסיס ירוק זית, שמנת ולב ירוק" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/13-photowall-sage-12.jpg", alt: "קיר צילום לבת מצווה בגווני ירוק מרווה, שמנת וזהב עם ספרות מוארות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/14-easel-blush-12.jpg", alt: "עיצוב בת מצווה בגווני ורוד פודרה וזהב עם ספרות 12 וכן ציור" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/15-photowall-rosegold-12.jpg", alt: "קיר צילום לבת מצווה בגווני רוז גולד, לבן וכרום עם ספרות מוארות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/16-photowall-blush-white-12.jpg", alt: "קיר צילום לבת מצווה בגווני ורוד פודרה ולבן עם בלוני הליום וספרות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/17-photowall-neon-12.jpg", alt: "קיר צילום לבת מצווה בגווני פודרה, שמנת וזהב עם שלט ניאון וספרות מוארות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/18-photowall-yellow-13.jpg", alt: "קיר צילום לבר מצווה 13 עם קשת בלונים צהובים סמיילי וספרות מוארות" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/19-arch-lilac-12.jpg", alt: "קשת בלונים בגינה בגווני סגול, לילך ולבן עם ספרות 12 כסופות" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/20-plum-gold-12.jpg", alt: "ספרות 12 בזהב על בסיס סגול וכסף עם צמד זרי הליום תואמים" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/21-photowall-burgundy-12.jpg", alt: "קיר צילום לבת מצווה בגווני בורדו, ורוד עתיק וזהב עם ספרות מוארות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/22-photowall-ron-13.jpg", alt: "קיר צילום רון בר מצווה בגווני כחול מעושן, בז' וזהב עם ספרות מוארות 13" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/23-photowall-hadas-12.jpg", alt: "קיר צילום הדס בת מצווה 12 בגווני ורוד פודרה, שמנת וזהב עם ספרות מוארות" }
     ]
   },
   "brit": {
     title: "ברית / בריתה",
     desc: "עיצובים עדינים ואלגנטיים בגוונים רכים ליצירת אווירה מרגשת ומושלמת ביום המיוחד שלכם.",
     images: [
-      { src: "assets/images/event-brit.webp", alt: "חישוק בלונים בגווני תכלת, כחול ושמנת עם קוביות BABY לברית" }
+      { src: "assets/images/event-brit.webp", alt: "חישוק בלונים בגווני תכלת, כחול ושמנת עם קוביות BABY לברית" },
+      { src: "assets/images/gallery/brit/01-hoop-baby-teddies.jpg", alt: "עיצוב מלא לברית: חישוק בלונים בתכלת ושמנת, קוביות BABY ועמדת דובים" },
+      { src: "assets/images/gallery/brit/02-entrance-columns-blue.jpg", alt: "צמד עמודי בלוני הליום בגווני תכלת מעושן, שמנת וזהב לכניסה לברית" },
+      { src: "assets/images/gallery/brit/03-bubble-personal-blue.jpg", alt: "בלון בועה שקוף עם הקדשה אישית על בסיס תכלת מעושן, שמנת וזהב" }
     ]
   },
   "bouquets": {
@@ -53,7 +72,19 @@ const CATEGORY_GALLERIES = {
       { src: "assets/images/gallery/bouquets/02-red-white-hearts.jpg", alt: "צמד זרי בלונים עומדים באדום ולבן פנינה עם לבבות כסף ומתנת בלונים" },
       { src: "assets/images/gallery/bouquets/03-star-helium-bouquet.jpg", alt: "זר בלוני הליום בסגול וזהב עם מרכז שולחן כוכב כסוף" },
       { src: "assets/images/gallery/bouquets/04-gold-gift-bouquet.jpg", alt: "מתנת בלונים בזהב כרום וסרט כסוף עם זר בלוני הליום בכחול וזהב" },
-      { src: "assets/images/gallery/bouquets/05-blue-gift-bouquet.jpg", alt: "מתנת בלונים בכחול רויאל וזהב עם בלוני הליום תואמים" }
+      { src: "assets/images/gallery/bouquets/05-blue-gift-bouquet.jpg", alt: "מתנת בלונים בכחול רויאל וזהב עם בלוני הליום תואמים" },
+      { src: "assets/images/gallery/bouquets/06-lilac-helium-19.jpg", alt: "זר בלוני הליום בגווני סגול לילך וכסף עם ספרות 19 והקדשה אישית" },
+      { src: "assets/images/gallery/bouquets/07-blue-birthday-18.jpg", alt: "זר בלוני הליום בתכלת וכחול עם בלון יום הולדת שמח, כתר וספרות 18" },
+      { src: "assets/images/gallery/bouquets/08-blue-silver-20.jpg", alt: "זר בלוני הליום בכחול מטאלי וכסף עם ספרות 20" },
+      { src: "assets/images/gallery/bouquets/09-gold-helium-50.jpg", alt: "זר בלוני הליום ספרות 50 בזהב מטאלי" },
+      { src: "assets/images/gallery/bouquets/10-rosegold-helium-10.jpg", alt: "זר בלוני הליום ספרות 10 ברוז גולד" },
+      { src: "assets/images/gallery/bouquets/11-red-heart-30.jpg", alt: "זר בלונים עומד עם לב אדום חלול, ספרות 30 ולבבות הליום באדום וכסף" },
+      { src: "assets/images/gallery/bouquets/12-rosegold-heart-crown.jpg", alt: "זר בלונים עם לב רוז גולד חלול, כתר ובלוני הליום בוורוד ושמנת" },
+      { src: "assets/images/gallery/bouquets/13-gold-blush-heart-14.jpg", alt: "זר בלוני הליום בזהב, שמנת וורוד עם לב רוז גולד וספרות 14" },
+      { src: "assets/images/gallery/bouquets/14-pastel-kitty-2.jpg", alt: "זר בלונים מתוק ליום הולדת 2 עם חתלתולה בגווני פסטל ובלוני הליום" },
+      { src: "assets/images/gallery/bouquets/15-red-heart-40.jpg", alt: "זר בלוני הליום באדום ושקוף עם לב אדום וספרות 40 כסופות" },
+      { src: "assets/images/gallery/bouquets/16-mauve-purple-8.jpg", alt: "זר בלוני הליום ליום הולדת 8 בגווני רוז גולד, סגול מטאלי ולילך" },
+      { src: "assets/images/gallery/bouquets/17-silver-black-16.jpg", alt: "זר בלוני הליום ספרות 16 בכסף ושחור" }
     ]
   },
   "birthday": {
@@ -66,7 +97,16 @@ const CATEGORY_GALLERIES = {
       { src: "assets/images/gallery/birthday/04-arch-pink-9.jpg", alt: "קשת בלונים אורגנית ליום הולדת 9 בגווני ורוד עתיק, שמנת וזהב כרום" },
       { src: "assets/images/gallery/birthday/05-hoop-navy-80.jpg", alt: "חישוק בלונים חגיגי בכחול כהה וזהב עם ספרות 80 כסופות" },
       { src: "assets/images/gallery/birthday/06-room-pink-30.jpg", alt: "הפתעת יום הולדת 30 בבית עם בלוני ספרות כסופים ובלוני הליום בתקרה" },
-      { src: "assets/images/gallery/birthday/07-happy-birthday-room.jpg", alt: "הפתעת יום הולדת בבית עם אותיות HAPPY BIRTHDAY, מתנת בלונים והליום בתקרה" }
+      { src: "assets/images/gallery/birthday/07-happy-birthday-room.jpg", alt: "הפתעת יום הולדת בבית עם אותיות HAPPY BIRTHDAY, מתנת בלונים והליום בתקרה" },
+      { src: "assets/images/gallery/birthday/08-room-red-16.jpg", alt: "הפתעת יום הולדת 16 בחדר בגווני אדום, לבן וכסף עם מתנת בלונים ולבבות" },
+      { src: "assets/images/gallery/birthday/09-room-navy-18.jpg", alt: "הפתעת יום הולדת 18 בסלון עם אותיות HAPPY BIRTHDAY וכוכבים בכחול וכסף" },
+      { src: "assets/images/gallery/birthday/10-room-rosegold-16.jpg", alt: "הפתעת יום הולדת 16 בחדר בגווני רוז גולד, ורוד בייבי ולבן עם לבבות" },
+      { src: "assets/images/gallery/birthday/11-room-lightblue-16.jpg", alt: "הפתעת יום הולדת 16 בחדר בגווני כסף, תכלת ולבן" },
+      { src: "assets/images/gallery/birthday/12-room-sage-5.jpg", alt: "הפתעת יום הולדת 5 בסלון בגווני ירוק מרווה, זהב ושמנת עם כתר וכוכב" },
+      { src: "assets/images/gallery/birthday/13-room-silver-heart.jpg", alt: "הפתעת יום הולדת בחדר בגווני כסף ולבן עם לב חלול כסוף ובלוני הליום בתקרה" },
+      { src: "assets/images/gallery/birthday/14-room-royal-18.jpg", alt: "הפתעת יום הולדת 18 בסלון בגווני כחול רויאל, כסף וזהב עם בלוני הליום בתקרה" },
+      { src: "assets/images/gallery/birthday/15-room-blush-6.jpg", alt: "הפתעת יום הולדת 6 בסלון בגווני ורוד עתיק, רוז גולד וזהב עם לב הליום" },
+      { src: "assets/images/gallery/birthday/16-room-pink-silver-50.jpg", alt: "הפתעת יום הולדת 50 בסלון בגווני ורוד, כסף ולבן עם בלוני רצפה והליום" }
     ]
   },
   "custom-balloons": {
@@ -77,18 +117,70 @@ const CATEGORY_GALLERIES = {
       { src: "assets/images/whyus-gold-50.webp", alt: "עיצוב בלונים יוקרתי ליום הולדת 50 בגווני זהב שמפניה ולבן עם כתר ובקבוק שמפניה" },
       { src: "assets/images/gallery/custom-balloons/02-luxury-50-crowns.jpg", alt: "עיצוב בלונים יוקרתי לספרות 50 בשחור וזהב עם צמד כתרים מוזהבים" },
       { src: "assets/images/gallery/custom-balloons/03-sculpted-bow-15.jpg", alt: "עיצוב בלונים יוקרתי עם פפיון רוז גולד מפוסל וספרות 15 בלבן מט" },
-      { src: "assets/images/gallery/custom-balloons/04-themed-spongebob-26.jpg", alt: "עיצוב בלונים נושאי מותאם אישית עם בלוני בובספוג וספרות 26 בכסף וצהוב" }
+      { src: "assets/images/gallery/custom-balloons/04-themed-spongebob-26.jpg", alt: "עיצוב בלונים נושאי מותאם אישית עם בלוני בובספוג וספרות 26 בכסף וצהוב" },
+      { src: "assets/images/gallery/custom-balloons/05-pink-bows-16.jpg", alt: "מעמד ספרות 16 בוורוד עם עיטורי פפיונים, בסיס בורדו ובלוני הליום" },
+      { src: "assets/images/gallery/custom-balloons/06-silver-red-crown-80.jpg", alt: "מעמד ספרות 80 כסופות עם כתר זהב ובסיס אדום ולבן" },
+      { src: "assets/images/gallery/custom-balloons/07-purple-silver-16.jpg", alt: "מעמד ספרות 16 כסופות עם לב כסוף על בסיס סגול, לילך וכסף" },
+      { src: "assets/images/gallery/custom-balloons/08-white-rosegold-17.jpg", alt: "מעמד ספרות 17 בלבן מט עם עיטורי רוז גולד, בסיס ורוד ובלוני הליום" },
+      { src: "assets/images/gallery/custom-balloons/09-champagne-crown-50.jpg", alt: "עיצוב יוקרתי ליום הולדת 50 בשמפניה וזהב עם בקבוק שמפניה ועמוד כתר" },
+      { src: "assets/images/gallery/custom-balloons/10-blue-lilac-8.jpg", alt: "מעמד ספרה 8 בתכלת מטאלי על בסיס סגול ולילך עם בלוני לב" },
+      { src: "assets/images/gallery/custom-balloons/11-gold-blush-14.jpg", alt: "מעמד ספרות 14 בזהב על בסיס ורוד ולבן עם צמד זרי הליום ולב זהב" },
+      { src: "assets/images/gallery/custom-balloons/12-champagne-beer-18.jpg", alt: "עיצוב ספרות 18 בשמפניה עם כוס בירה, כתר ובסיס בורדו וכסף" },
+      { src: "assets/images/gallery/custom-balloons/13-white-teal-15.jpg", alt: "מעמד ספרות 15 בלבן מט על בסיס טורקיז-כחול וכסף עם בלוני הליום" },
+      { src: "assets/images/gallery/custom-balloons/14-white-black-crown-40.jpg", alt: "מעמד ספרות 40 בלבן מט עם כתר זהב, בסיס שחור-זהב ולבבות הליום" },
+      { src: "assets/images/gallery/custom-balloons/15-silver-blue-crown-16.jpg", alt: "מעמד ספרות 16 כסופות עם כתר כסף על בסיס תכלת ולבן" },
+      { src: "assets/images/gallery/custom-balloons/16-silver-blush-30.jpg", alt: "מעמד ספרות 30 כסופות עם כתר קטן על בסיס ורוד פודרה ולילך" },
+      { src: "assets/images/gallery/custom-balloons/17-white-silver-gold-18.jpg", alt: "מעמד ספרות 18 בלבן מט על בסיס כסף וזהב עם לבבות הליום" },
+      { src: "assets/images/gallery/custom-balloons/18-white-blue-gold-43.jpg", alt: "מעמד ספרות 43 בלבן מט על בסיס כחול מעושן, זהב ושמנת עם בלוני הליום" },
+      { src: "assets/images/gallery/custom-balloons/19-gold-burgundy-50.jpg", alt: "מעמד ספרות 50 בזהב על בסיס בורדו ושמנת עם לב רוז גולד" },
+      { src: "assets/images/gallery/custom-balloons/20-rosegold-burgundy-18.jpg", alt: "מעמד ספרות 18 ברוז גולד על בסיס בורדו וורוד עם בלוני הליום" },
+      { src: "assets/images/gallery/custom-balloons/21-white-rosegold-16.jpg", alt: "מעמד ספרות 16 בלבן מט על בסיס רוז גולד וורוד עם לבבות הליום" }
     ]
   },
   "corporate": {
     title: "עיצוב אירועים עסקיים",
     desc: "עיצוב חלל בהתאמה אישית, בלונים ממותגים ושילוב צבעי המותג לשפה עיצובית מדויקת.",
     images: [
+      { src: "assets/images/gallery/corporate/09-miloubar-branded-office.jpg", alt: "עיצוב בלונים ממותג למשרדי מילובר בצבעי המותג ירוק, לבן וכסף" },
+      { src: "assets/images/gallery/corporate/08-office-entrance-branded.jpg", alt: "צמד עמודי בלונים ממותגים בכניסה למשרדים בגווני ירוק, לבן וכסף" },
+      { src: "assets/images/gallery/corporate/06-podium-purple-silver.jpg", alt: "עיצוב בלונים לטקס פודיום באירוע ספורט עם צמד עמודים בסגול וכסף" },
+      { src: "assets/images/gallery/corporate/07-podium-red-white.jpg", alt: "עיצוב בלונים לטקס פודיום באירוע ספורט עם צמד עמודים באדום ולבן" },
       { src: "assets/images/gallery/corporate/01-venue-orbs-tables.webp", alt: "עיצוב שולחנות אירוע עם ראנר ירוק מרווה, ורדים ורודים ובלוני הליום זהב ולבן" },
       { src: "assets/images/gallery/corporate/02-hall-round-tables.webp", alt: "אולם אירועים מעוצב עם שולחנות לבנים, ראנר מרווה ובלוני לב וכוכב" },
       { src: "assets/images/gallery/corporate/03-long-table-orbs.webp", alt: "שולחן אירוע ארוך מעוצב עם בלוני זהב ולבן וסידורי פרחים" },
       { src: "assets/images/gallery/corporate/04-centerpiece-pink-roses.webp", alt: "מרכז שולחן אלגנטי עם ורדים ורודים, אקליפטוס ואגרטלי זכוכית" },
       { src: "assets/images/gallery/corporate/05-centerpiece-white-roses.webp", alt: "מרכז שולחן עם ורדים לבנים, אקליפטוס וסרטי זהב על פלטת עץ" }
+    ]
+  },
+  "tables": {
+    title: "עיצוב שולחנות ושולחנות מתוקים",
+    desc: "עיצוב שולחנות אירוח, מרכזי שולחן ושולחנות מתוקים מוקפדים שיוצרים מראה חגיגי והרמוני לכל אירוע.",
+    images: [
+      { src: "assets/images/gallery/tables/01-round-table-sage-heart.jpg", alt: "שולחן אירוח עגול מעוצב עם ראנר ירוק מרווה, פרחים ובלוני לב וכוכב" },
+      { src: "assets/images/gallery/tables/02-hall-long-tables-blush.jpg", alt: "אולם מעוצב עם שולחנות אירוח ארוכים ובלוני הליום בזהב וורוד" },
+      { src: "assets/images/gallery/tables/03-venue-tables-orbs.jpg", alt: "שולחנות אירוע עם ראנר ירוק מרווה, סידורי פרחים ובלוני כרום" },
+      { src: "assets/images/gallery/tables/04-centerpiece-pink-vases.jpg", alt: "מרכז שולחן עם אגרטלי זכוכית, ורדים ורודים ועלי אקליפטוס על פלטת עץ" },
+      { src: "assets/images/gallery/tables/05-favors-table-fans.jpg", alt: "שולחן קבלת פנים מעוצב עם מניפות ומזכרות לאורחים על ראנר ירוק מרווה" },
+      { src: "assets/images/gallery/tables/06-sweet-table-yaar-13-wide.jpg", alt: "שולחן מתוקים מלא לבר מצווה 13 בשחור וזהב עם ספרות בלונים ובלוני תקרה" },
+      { src: "assets/images/gallery/tables/07-sweet-table-yaar-13-left.jpg", alt: "שולחן מתוקים מעוצב בשחור וזהב עם צנצנות ממתקים, חטיפים ובלונים" },
+      { src: "assets/images/gallery/tables/08-sweet-table-yaar-13-right.jpg", alt: "פינת מתוקים וחטיפים מעוצבת בשחור וזהב לבר מצווה" },
+      { src: "assets/images/gallery/tables/09-sweet-table-yaar-13-top.jpg", alt: "תקריב של שולחן מתוקים לבר מצווה 13 עם ממתקים, קינוחים ועיצוב זהב" }
+    ]
+  },
+  "flowers": {
+    title: "שזירת פרחים",
+    desc: "זרי פרחים טריים, סידורי פרחים על כן ציור, מרכזי שולחן וזרי ראש שזורים באהבה ובסטייל טבעי.",
+    images: [
+      { src: "assets/images/gallery/flowers/01-pink-roses-arrangement.jpg", alt: "סידור פרחים טבעי עם ורדים ורודים, פרחי בר וירק רענן" },
+      { src: "assets/images/gallery/flowers/02-sunflower-blue-bouquet.jpg", alt: "זר פרחים צבעוני ומרענן עם חמנייה, פרחים כחולים וירק" },
+      { src: "assets/images/gallery/flowers/03-colorful-box-arrangement.jpg", alt: "סידור פרחים עשיר בקופסה לבנה עם חמנייה, ורדים ופרחי עונה" },
+      { src: "assets/images/gallery/flowers/04-easel-sign-flowers.jpg", alt: "סידור פרחים מרשים בוורוד וירק על כן ציור עם שלט קבלת פנים" },
+      { src: "assets/images/gallery/flowers/05-centerpiece-eucalyptus.jpg", alt: "מרכז שולחן מעוצב עם ורדים ורודים, אקליפטוס ואגרטלים על פלטת עץ" },
+      { src: "assets/images/gallery/flowers/06-lilac-eucalyptus-bouquet.jpg", alt: "זר פרחים כפרי בגווני סגול לילך, לבן וענפי אקליפטוס" },
+      { src: "assets/images/gallery/flowers/07-yaffit-hand-bouquet.jpg", alt: "יפית מחזיקה זר פרחים טרי שזור בגווני לבן, סגול וורוד עטוף בנייר פודרה" },
+      { src: "assets/images/gallery/flowers/08-white-chrysanthemum-table.jpg", alt: "סידור פרחים לבנים אלגנטי על שולחן בר לבן עם כוסות חרוטות" },
+      { src: "assets/images/gallery/flowers/09-easel-floral-display.jpg", alt: "סידור פרחים עשיר בגווני ורוד ולבן על כן ציור מעץ" },
+      { src: "assets/images/gallery/flowers/10-floral-head-crown.jpg", alt: "זר פרחים עדין לראש בגווני ורוד פודרה ופרחים יבשים" }
     ]
   }
 };
