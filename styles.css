@@ -569,7 +569,7 @@ textarea:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 25%;
 }
 
 /* ==========================================================================
@@ -1755,58 +1755,45 @@ textarea:focus-visible {
 }
 
 @media (max-width: 640px) {
-  /* ==========================================================================
-   Accessibility Utilities (Visually Invisible Unless Activated)
-   ========================================================================== */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-.skip-link {
-  position: fixed;
-  top: -100px;
-  inset-inline-start: 16px;
-  z-index: 999;
-  padding: 12px 20px;
-  border-radius: var(--radius-pill);
-  background-color: var(--text-dark);
-  color: #ffffff;
-  font-size: 0.96rem;
-  font-weight: 500;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
-  transition: top 0.18s ease;
-}
-
-.skip-link:focus-visible {
-  top: 16px;
-  outline: 3px solid var(--accent-taupe);
-  outline-offset: 3px;
-}
-
-main:focus {
-  outline: none;
-}
-
-/* Crisp keyboard-only focus indicators (invisible for mouse users) */
-a:focus-visible,
-button:focus-visible,
-[role="button"]:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid var(--text-dark);
-  outline-offset: 3px;
-}
-
-.container {
+  .container {
     padding-inline: 16px;
+  }
+
+  .site-masthead {
+    position: relative;
+    z-index: 1;
+    border-bottom: 1px solid rgba(222, 216, 209, 0.7);
+  }
+
+  .hero-banner {
+    padding: 10px 0;
+  }
+
+  .hero-logo-img {
+    max-width: 120px;
+  }
+
+  /* Overlap the sticky navbar onto the compact mobile masthead so the
+     hamburger sits inline beside the centered logo with the divider right below */
+  .site-nav {
+    margin-top: -75px;
+    margin-bottom: 21px;
+  }
+
+  .site-nav:not(.is-docked) {
+    background-color: transparent;
+    backdrop-filter: none;
+    border-bottom-color: transparent;
+    pointer-events: none;
+  }
+
+  .site-nav:not(.is-docked) .nav-toggle,
+  .site-nav:not(.is-docked) .mobile-menu {
+    pointer-events: auto;
+  }
+
+  .site-nav:not(.is-docked) .mobile-menu {
+    margin-top: 21px;
   }
 
   .btn-nav-wa {
