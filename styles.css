@@ -266,7 +266,7 @@ textarea:focus-visible {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  min-height: 64px;
+  min-height: 54px;
   gap: 20px;
 }
 
@@ -412,7 +412,7 @@ textarea:focus-visible {
 .hero-banner {
   position: relative;
   z-index: 2;
-  padding: 26px 0 18px;
+  padding: 20px 0 4px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1634,7 +1634,7 @@ textarea:focus-visible {
   }
 
   .hero-banner {
-    padding: 20px 0 12px;
+    padding: 16px 0 4px;
   }
 
   .hero-photo-overlay {
